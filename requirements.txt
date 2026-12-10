@@ -1,9 +1,7 @@
-pandas
-numpy
-scikit-learn
-matplotlib
-seaborn
-lightgbm
-xgboost
+# Python 3.11 or newer is required (pandas 3 does not support older versions).
+pandas>=3.0
+numpy>=2.0
+scikit-learn>=1.6
+matplotlib>=3.8
 jupyter
 nbstripout

@@ -1,0 +1,5 @@
+feature_test,mae_gbp,difference_from_baseline
+Original baseline,211173.51,0.0
+Area per bedroom,211962.6,-789.09
+Distance to Central London,209782.51,1391.0
+Seasonal features,213094.46,-1920.95

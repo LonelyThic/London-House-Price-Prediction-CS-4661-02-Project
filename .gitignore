@@ -1,4 +1,8 @@
 # --- Data (never commit Kaggle competition data) ---
+data/*
+Data/*
+!data/datareadme.md
+!Data/datareadme.md
 *.zip
 
 # --- Generated outputs ---
@@ -13,8 +17,8 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
-.venv/
-venv/
+.venv*/
+venv*/
 env/
 
 # --- Jupyter ---

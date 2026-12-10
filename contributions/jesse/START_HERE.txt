@@ -1,0 +1,21 @@
+VISUALIZATION — JESSE SAROCA
+
+Figures that summarize the feature engineering experiments.
+
+FILES
+notebooks/FeatureComparisonFigures.ipynb: creates all three figures.
+reports/figures/feature_mae_comparison.png: each new feature's 2023 MAE
+  against the baseline (axis zoomed to show small differences).
+reports/figures/seasonal_index.png: London price index averaged for each
+  calendar month.
+reports/figures/floor_area_correlations.png: how strongly bedrooms, bathrooms
+  and living rooms correlate with floor area.
+
+INPUTS
+The notebook reads results saved by teammates' scripts:
+contributions/steven/reports/price_index.csv
+contributions/herlyn/reports/training_correlations.csv
+
+REPRODUCIBILITY
+Open the notebook from inside the repository and choose Run All.
+Figures are saved to contributions/jesse/reports/figures/.

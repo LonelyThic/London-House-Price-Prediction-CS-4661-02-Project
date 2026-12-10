@@ -1,0 +1,7 @@
+model,auc_from_predicted_price
+Median baseline,0.8807
+Ridge regression,0.9294
+K-nearest neighbors,0.9411
+Decision tree,0.938
+Random forest,0.9571
+Gradient boosting,0.9555

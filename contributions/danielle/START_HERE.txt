@@ -1,0 +1,30 @@
+FEATURE ENGINEERING — DANIELLE GARCIA
+
+Four new features were tested, each added on its own to the team's
+gradient-boosting baseline and scored with MAE on all 2023 sales.
+
+FILES
+feature_review.py: re-runs the distance, area-per-bedroom and seasonal tests.
+notebooks/DistanceToCentralLondonImprove.ipynb: step-by-step distance feature.
+notebooks/FeaturesReport.ipynb: summary of all four feature tests.
+reports/feature_results.csv: results saved by feature_review.py.
+
+RESULTS (2023 validation MAE, lower is better)
+Original baseline: £211,173.51
+Distance to Central London: £209,782.51 (−£1,391.00)
+Historical average price per outcode: £211,441.56 (+£268.05)
+Area per bedroom: £211,962.60 (+£789.09)
+Seasonal features: £213,094.46 (+£1,920.95)
+
+All changes are within about £2,000, which is how much the score moves between
+random seeds. On top of the previous-sale features, distance did not help
+(average £199,162 → £199,804 over three seeds), so the final model does not use
+these features.
+
+REPRODUCIBILITY
+Run from the repository root:
+
+python -m contributions.danielle.feature_review
+
+The outcode-average test's original code is not in the repository yet, so it is
+not re-run by the script.

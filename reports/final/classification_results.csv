@@ -1,0 +1,6 @@
+model,auc,accuracy,precision,recall,f1
+Logistic regression,0.9469,0.8572,0.8023,0.9336,0.863
+K-nearest neighbors,0.9471,0.8749,0.8657,0.8763,0.871
+Decision tree,0.9422,0.8771,0.8705,0.8751,0.8728
+Random forest,0.9642,0.8989,0.8953,0.8948,0.8951
+Gradient boosting,0.9663,0.9009,0.8895,0.9071,0.8982

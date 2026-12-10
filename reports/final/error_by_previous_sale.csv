@@ -1,0 +1,3 @@
+group,sales,mae_gbp,median_abs_pct_error
+No previous sale,10480,280405.27,15.52
+Has previous sale,22929,160985.04,10.38

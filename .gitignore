@@ -1,5 +1,4 @@
 # --- Data (never commit Kaggle competition data) ---
-data/
 *.zip
 
 # --- Generated outputs ---
